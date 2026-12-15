@@ -1,3 +1,4 @@
+
 import pytest
 
 from app import create_app
@@ -16,6 +17,12 @@ def test_home_page_loads(client):
     response = client.get("/")
     assert response.status_code == 200
     assert b"notes app" in response.data
+
+
+def test_about_page_loads(client):
+    response = client.get("/about")
+    assert response.status_code == 200
+    assert b"About Workora Notes App" in response.data
 
 
 def test_health_without_redis(client):
