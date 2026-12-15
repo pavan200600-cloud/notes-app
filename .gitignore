@@ -8,3 +8,6 @@ htmlcov/
 .env
 
 .venv/
+.venv/
+.venv-*/
+venv/

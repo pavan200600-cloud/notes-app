@@ -1,7 +1,9 @@
+
 """Notes app: the Workora DevOps starter app (made up for practice).
 
 Routes
   GET    /                 home page
+  GET    /about            about page
   GET    /health           health check for Docker, Compose and Kubernetes
   GET    /version          the release number, read from APP_VERSION
   GET    /visits           a visit counter (kept in Redis when REDIS_URL is set)
@@ -49,7 +51,20 @@ def create_app():
             "<!doctype html><title>Notes app</title>"
             "<h1>Workora notes app</h1>"
             f"<p>Version {version}. Try <a href='/api/notes'>/api/notes</a>, "
-            "<a href='/health'>/health</a> and <a href='/visits'>/visits</a>.</p>"
+            "<a href='/health'>/health</a>, <a href='/visits'>/visits</a> "
+            "and <a href='/about'>/about</a>.</p>"
+        )
+
+    @app.get("/about")
+    def about():
+        return (
+            "<!doctype html><title>About</title>"
+            "<h1>About Workora Notes App</h1>"
+            "<p>A Flask notes application built for "
+            "Workora DevOps internship practice.</p>"
+            "<p>This project demonstrates Git, GitHub, "
+            "branches and pull requests.</p>"
+            "<a href='/'>Back to Home</a>"
         )
 
     @app.get("/health")
