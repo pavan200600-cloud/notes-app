@@ -66,3 +66,29 @@ The app reads its settings from environment variables:
 - No Kubernetes or Terraform files (Tasks 5 and 6)
 
 You write these yourself. Never commit passwords, tokens or a real `.env` file.
+## Team workflow
+
+This project demonstrates a professional Git and GitHub collaboration workflow as part of the Workora DevOps internship.
+
+### Practices implemented
+
+- Protected the main branch using GitHub rulesets.
+- Developed features using separate Git branches.
+- Added an About page with an automated test.
+- Used pull requests to merge changes into main.
+- Created and manually resolved an intentional merge conflict.
+- Used clear and descriptive commit messages.
+- Deleted merged feature branches.
+- Added contribution guidelines in CONTRIBUTING.md.
+
+### Merge conflict resolution
+
+Two documentation branches modified the same title in README.md. The conflict was resolved manually using Git and VS Code by combining the useful information from both changes.
+
+### Testing
+
+The project contains 12 automated tests using pytest. Flake8 is used to check Python code quality.
+
+### Version
+
+The completed Git workflow milestone is tagged as `v1.0.0`.
