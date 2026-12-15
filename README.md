@@ -1,5 +1,5 @@
-# # Workora DevOps Internship - Flask Notes App
-
+<<<<<<< HEAD
+#  Workora DevOps Internship - Flask Notes Application
 A small Python web app for Workora DevOps Tasks 1 to 6. It keeps short notes and counts visits.
 It is made up for practice.
 
